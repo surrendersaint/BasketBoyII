@@ -1,0 +1,149 @@
+@import url('https://fonts.cdnfonts.com/css/rogan');
+@import url('https://fonts.googleapis.com/css2?family=Bai+Jamjuree&display=swap');
+
+.bkb-b {
+ max-width: 700px;
+ box-sizing: border-box;
+ padding: 30px 30px 1px 30px;
+ margin: auto;
+ background: var(--ngclw);
+}
+
+.bkb-bb {
+ max-width: 650px;
+ display: flex;
+ justify-content: center;
+ font-family: rogan;
+ text-align: center;
+ margin: auto;
+ font-size: clamp(1.3rem, 1.3rem, 1.3rem);
+ border: 1px solid var(--ngcl);
+}
+
+#bkb-a {
+ width: 13.5%;
+ aspect-ratio: 1 / 1;
+ box-sizing: border-box;
+ padding: 15px;
+ background: var(--ngcl);
+ color: var(--ngclw);
+}
+
+#bkb-n {
+ width: 100%;
+ box-sizing: border-box;
+ padding: 15px;
+ background: var(--ngclw);
+ color: var(--ngcl);
+ font-size: clamp(1.1rem, 1.5rem, 1.5rem);
+}
+
+#bkb-g {
+ width: 13.5%;
+ aspect-ratio: 1 / 1;
+ box-sizing: border-box;
+ padding: 15px;
+ background: var(--ngclw);
+ color: var(--ngcl);
+ border-left: 1px solid var(--ngcl);
+}
+
+#bkb-sg {
+ font-size: clamp(0.5rem, 0.5rem, 0.8rem);
+ margin-bottom: -8px;
+}
+
+.bkb-sb {
+ max-width: 660px;
+ margin: 30px auto;
+ display: flex;
+ gap: 4%;
+ justify-content: center;
+ position: relative;
+}
+
+#bkb-wr {
+ width: 10%;
+ aspect-ratio: 1 / 1;
+ position: absolute;
+ translate: 490% 100%;
+ background: url(https://iili.io/3RPjPlR.png) center / cover;
+}
+
+#bkb-wl {
+ width: 10%;
+ aspect-ratio: 1 / 1;
+ position: absolute;
+ translate: -490% 100%;
+ background: url(https://iili.io/3RPjPlR.png) center / cover;
+}
+
+.bkb-pt {
+ width: 30%;
+ aspect-ratio: 1 / 1;
+ border-radius: 10px;
+}
+
+.bkb-bl {
+ max-width: 650px;
+ margin: auto;
+ position: relative;
+ display: flex;
+ column-gap: 1rem;
+ margin-block: 40px;
+}
+
+.bkb-gd {
+ width: 40px;
+ display: flex;
+ flex-direction: column;
+ row-gap: 0.5rem;
+}
+
+#bkb-dt {
+ border: 1px solid var(--ngcl);
+ height: 40px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ color: var(--ngcl);
+}
+
+#bkb-sc {
+ border: 1px solid var(--ngcl);
+ flex: 1;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ writing-mode: vertical-lr;
+ font-family: Rogan;
+ line-height: 1;
+ background: var(--ngcl);
+ color: var(--ngclw);
+ font-size: clamp(0.8rem, 1vw, 1rem);
+}
+
+.bkb-hb {
+ width: 90%;
+ border: 1px solid var(--ngcl);
+ margin-left: auto;
+ background: var(--ngclw);
+ color: var(--ngcl);
+ font-family: Bai Jamjuree;
+ font-size: clamp(0.9rem, 1rem, 0.95rem);
+ text-align: justify;
+}
+
+.bkb-rp {
+ width: 100%;
+ min-height: 250px;
+ box-sizing: border-box;
+ padding: 30px;
+ border-bottom: 1px solid var(--ngcl);
+}
+
+#bkb-nt {
+ width: 100%;
+ box-sizing: border-box;
+ padding: 10px 30px;
+}
